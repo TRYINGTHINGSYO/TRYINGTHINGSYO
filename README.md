@@ -33,4 +33,4 @@ A realtime worker for routing livestream chat and queue commands across multiple
 
 ## Interests
 
-Game recompilation Â· reverse engineering Â· AI Â· software development Â· computer hardware Â· performance optimization
+Game recompilation | reverse engineering | AI | software development | computer hardware | performance optimization
