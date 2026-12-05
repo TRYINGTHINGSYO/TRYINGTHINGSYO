@@ -1,36 +1,60 @@
-# Blake Sims
+Blake Sims
 
-I'm a political science major with a sociology minor at the University of Central Arkansas, graduating in spring 2027. I like figuring out how software works, solving practical problems, and building things that are useful.
+I’m a political science major with a minor in sociology at the University of Central Arkansas, graduating in Spring 2027.
 
-My main interests are game recompilation, reverse engineering, AI, software development, computer hardware, and performance optimization. I am still learning, but I enjoy working through difficult technical problems and documenting what I find.
+Outside of academics, I develop software, contribute to open-source projects, and explore how complex systems work. My technical interests include reverse engineering, game recompilation, artificial intelligence, computer hardware, and performance optimization.
 
-## Selected work
+I focus on solving practical problems, understanding underlying systems, and documenting technical findings.
 
-### Skate 3 Recomp
+Projects
 
-I contributed a Windows fix that removed on-disk executable rewriting and the hidden PowerShell cleanup process from Skate 3 Recomp. The runtime window and taskbar icon behavior stayed intact.
+exsoftware
 
-The original PR was closed after the fix was integrated through a separate upstream commit. The maintainer credited me as a co-author, and the change shipped in v2.1.0.
+An evidence-driven static analysis tool designed to help users understand unfamiliar software without executing it.
 
-- [Original PR #209](https://github.com/mchughalex/skate3recomp/pull/209)
-- [Integrated commit](https://github.com/mchughalex/skate3recomp/commit/6a0736504463d36c36ad2b468f98cf155b723a24)
-- [v2.1.0 release](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0)
-- [Maintainer confirmation](https://github.com/mchughalex/skate3recomp/pull/209#issuecomment-7333222864)
+* Inspects files, dependencies, and software capabilities.
+* Identifies unusual characteristics through deterministic analysis.
+* Produces structured reports supported by technical evidence.
+* Prioritizes software transparency and reproducible findings.
 
-An independent Windows test reported that the game still worked, the executable SHA-256 stayed unchanged, and Microsoft Defender reported no threats for that tested build. That was a test result for that build, not a claim that every detection was eliminated.
+GithubArchiver
 
-### [exsoftware](https://github.com/TRYINGTHINGSYO/exsoftware)
+An append-only GitHub repository metadata archive and search platform focused on software discovery and digital preservation.
 
-An evidence-backed static analysis tool for inspecting files, dependencies, capabilities, and unusual behavior without executing the analyzed file.
+Built around GH Archive, GitHub Search, SQLite, and SvelteKit.
 
-### [GithubArchiver](https://github.com/TRYINGTHINGSYO/GithubArchiver)
+LiveQueue
 
-An append-only GitHub repository metadata and search project built around GH Archive, GitHub Search, SQLite, and a SvelteKit interface.
+A real-time worker designed to route livestream chat messages and queue commands across multiple streamers.
 
-### [LiveQueue](https://github.com/TRYINGTHINGSYO/LiveQueue)
+Open-Source Contributions
 
-A realtime worker for routing livestream chat and queue commands across multiple streamers.
+Skate 3 Recomp
 
-## Interests
+Contributed a Windows runtime fix that eliminated on-disk executable rewriting and a hidden PowerShell cleanup process while preserving window and taskbar icon functionality.
 
-Game recompilation | reverse engineering | AI | software development | computer hardware | performance optimization
+The fix was integrated upstream, credited to me as a co-author, and released in v2.1.0.
+
+Independent Windows testing confirmed that the tested build remained functional, preserved the executable’s SHA-256 hash, and produced no Microsoft Defender detections during that test.
+
+* Original Pull Request #209
+* Integrated Commit
+* v2.1.0 Release
+* Maintainer Confirmation
+
+Areas of Interest
+
+* Software development and architecture
+* Software analysis and reverse engineering
+* Artificial intelligence and automation
+* Game recompilation and compatibility
+* Computer hardware and performance optimization
+* Digital preservation and open-source software
+
+Education
+
+University of Central Arkansas
+
+Bachelor of Science in Political Science
+Minor in Sociology
+Expected Graduation: Spring 2027
