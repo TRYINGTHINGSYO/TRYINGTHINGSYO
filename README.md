@@ -1,60 +1,33 @@
-Blake Sims
+![Blake Sims — Build, Analyze, Optimize](assets/profile-banner.svg)
 
-I’m a political science major with a minor in sociology at the University of Central Arkansas, graduating in Spring 2027.
+I build practical tools for understanding software, improving systems, and making complex technical workflows more accessible.
 
-Outside of academics, I develop software, contribute to open-source projects, and explore how complex systems work. My technical interests include reverse engineering, game recompilation, artificial intelligence, computer hardware, and performance optimization.
+## Featured projects
 
-I focus on solving practical problems, understanding underlying systems, and documenting technical findings.
+| Project | Focus |
+| --- | --- |
+| [**ExSoftware**](https://github.com/TRYINGTHINGSYO/exsoftware) | Local static file inspection and software version comparison with traceable evidence. Public source preview available. |
+| [**GitHubArchiver**](https://github.com/TRYINGTHINGSYO/GithubArchiver) | Repository metadata archiving, discovery, and digital preservation. |
+| [**LiveQueue**](https://github.com/TRYINGTHINGSYO/LiveQueue) | Real-time livestream chat routing and queue commands. |
 
-Projects
+## Open-source contributions
 
-exsoftware
+### Game recompilation & Windows engineering
 
-An evidence-driven static analysis tool designed to help users understand unfamiliar software without executing it.
+- [**Skate 3 Recomp**](https://github.com/TRYINGTHINGSYO/skate3recomp) — Contributed a Windows runtime fix removing on-disk executable rewriting and a hidden PowerShell cleanup process while preserving icon functionality. Integrated upstream in v2.1.0 with co-author credit.
+- [**Windows hardening work**](https://github.com/TRYINGTHINGSYO/skate3recomp-windows-hardening) — Related runtime engineering work.
+- [**WWE ’13 Recomp**](https://github.com/TRYINGTHINGSYO/wwe13-recomp) — Mouse hover and click support for in-game menus.
 
-* Inspects files, dependencies, and software capabilities.
-* Identifies unusual characteristics through deterministic analysis.
-* Produces structured reports supported by technical evidence.
-* Prioritizes software transparency and reproducible findings.
+## Technical interests
 
-GithubArchiver
+`Static analysis` · `Reverse engineering` · `Software security` · `Game recompilation` · `Automation` · `Performance optimization` · `Digital preservation`
 
-An append-only GitHub repository metadata archive and search platform focused on software discovery and digital preservation.
+## About me
 
-Built around GH Archive, GitHub Search, SQLite, and SvelteKit.
+Independent developer and open-source contributor. I value reproducible findings, practical engineering, and clear documentation.
 
-LiveQueue
+**University of Central Arkansas** · B.S. Political Science · Minor in Sociology · Expected Spring 2027
 
-A real-time worker designed to route livestream chat messages and queue commands across multiple streamers.
+---
 
-Open-Source Contributions
-
-Skate 3 Recomp
-
-Contributed a Windows runtime fix that eliminated on-disk executable rewriting and a hidden PowerShell cleanup process while preserving window and taskbar icon functionality.
-
-The fix was integrated upstream, credited to me as a co-author, and released in v2.1.0.
-
-Independent Windows testing confirmed that the tested build remained functional, preserved the executable’s SHA-256 hash, and produced no Microsoft Defender detections during that test.
-
-* Original Pull Request #209
-* Integrated Commit
-* v2.1.0 Release
-* Maintainer Confirmation
-
-Areas of Interest
-
-* Software development and architecture
-* Software analysis and reverse engineering
-* Artificial intelligence and automation
-* Game recompilation and compatibility
-* Computer hardware and performance optimization
-* Digital preservation and open-source software
-
-Education
-
-University of Central Arkansas
-
-Bachelor of Science in Political Science
-Minor in Sociology
-Expected Graduation: Spring 2027
+[Explore all public repositories](https://github.com/TRYINGTHINGSYO?tab=repositories)
