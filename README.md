@@ -1,32 +1,41 @@
-# Blake Sims
+# TRYINGTHINGSYO
 
-Independent developer and open-source contributor interested in software analysis, reverse engineering, game recompilation, and performance optimization.
+I build tools for inspecting software, tracing changes through Git history and testing how applications behave. I also contribute to game recompilation projects, with a focus on Windows compatibility and input handling.
 
-## ExSoftware
+## Featured projects
 
-**Local static file inspection and software version comparison.**
+### [ExSoftware](https://github.com/TRYINGTHINGSYO/exsoftware)
 
-ExSoftware examines executable formats, archives, dependencies, hashes, signature properties, and potential software capabilities without intentionally executing the inspected files. Findings are linked to evidence, with local analysis and worker containment on supported platforms.
+Compare two software versions locally. Follow a change into a nested archive, inspect executable imports and trace each finding to its source in the report.
 
-**v0.6.0 beta is available for Windows x64.**
+[Windows x64 beta](https://github.com/TRYINGTHINGSYO/exsoftware/releases/tag/v0.6.0) · [Sample comparison](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/examples/WALKTHROUGH.md) · [Security limits](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/docs/SECURITY_LIMITATIONS.md)
 
-[Repository](https://github.com/TRYINGTHINGSYO/exsoftware) · [Download beta](https://github.com/TRYINGTHINGSYO/exsoftware/releases/tag/v0.6.0) · [Security limitations](https://github.com/TRYINGTHINGSYO/exsoftware/blob/v0.6.0/docs/SECURITY_LIMITATIONS.md)
+[![ExSoftware comparing two versions of the Northstar sample archive](https://raw.githubusercontent.com/TRYINGTHINGSYO/exsoftware/preview/docs/screenshots/comparison.png)](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/docs/WORKSPACE.md)
 
-## Other projects
+| Project | My work | Explore |
+| --- | --- | --- |
+| [ViceLink Optimized](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized) | Event-driven UDP, player movement timing and regression labs in a fork of [NextMP/ViceLink](https://git.gtahub.st/NextMP/ViceLink). | [Experimental builds](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized/releases) |
+| [Kerosene Optimized](https://github.com/TRYINGTHINGSYO/Kerosene-Optimized) | Motorcycle and bicycle ejection protection, translations and simulator tests for [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene). | [Upstream PR #161](https://github.com/ACDevkit/Kerosene/pull/161) |
+| [Skate 3 Recomp](https://github.com/TRYINGTHINGSYO/skate3recomp) | Helped replace executable rewriting with runtime window icons on Windows. The [upstream project](https://github.com/mchughalex/skate3recomp) shipped the change with co-author credit. | [v2.1.0 notes](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0) |
+| [WWE ’13 Recomp](https://github.com/TRYINGTHINGSYO/wwe13-recomp) | Proposed mouse hover and click support for menus in [PromethenDev’s port](https://github.com/PromethenDev/wwe13-recomp). | [Upstream PR #98](https://github.com/PromethenDev/wwe13-recomp/pull/98) |
+| [Haxy Time Machine AI](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai) | An independent offline Git history explorer with revision-specific citations and optional local Ollama explanations. | [Dashboard transcript](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai/blob/main/docs/dashboard.txt) |
 
-| Project | Description |
-| --- | --- |
-| [GitHubArchiver](https://github.com/TRYINGTHINGSYO/GithubArchiver) | Repository metadata archiving, discovery, and digital preservation. |
-| [LiveQueue](https://github.com/TRYINGTHINGSYO/LiveQueue) | Real-time livestream chat routing and queue commands. |
+## More projects by category
 
-## Open-source contributions
+**Developer tools**  
+[Egress Lab](https://github.com/TRYINGTHINGSYO/egress-lab) tests keyboard access to cancellation and account deletion. [GithubArchive+](https://github.com/TRYINGTHINGSYO/GithubArchiver) indexes repository metadata from GH Archive and GitHub Search.
 
-- **[Skate 3 Recomp](https://github.com/TRYINGTHINGSYO/skate3recomp):** Windows runtime improvements that removed on-disk executable rewriting and a PowerShell cleanup process while preserving icon functionality. Integrated upstream in v2.1.0 with co-author credit.
-- **[WWE ’13 Recomp](https://github.com/TRYINGTHINGSYO/wwe13-recomp):** Mouse hover and click support for in-game menus.
-- **[Windows hardening](https://github.com/TRYINGTHINGSYO/skate3recomp-windows-hardening):** Related runtime engineering work.
+**Voice and livestreams**  
+[DiscordTalk](https://github.com/TRYINGTHINGSYO/DiscordTalk) runs a configurable voice assistant locally or in Discord. [LiveQueue](https://github.com/TRYINGTHINGSYO/LiveQueue) routes Twitch chat commands to streamer queues.
 
-## About
+**Web and desktop apps**  
+[ClosetMatch](https://github.com/TRYINGTHINGSYO/closetmatch) plans outfits from a personal wardrobe. [Group Theater](https://github.com/TRYINGTHINGSYO/MovieSite) synchronizes watch parties. [Photo Clip](https://github.com/TRYINGTHINGSYO/PhotoClip) sends iPhone photos to the Windows clipboard.
 
-Studying political science with a minor in sociology at the University of Central Arkansas. Expected graduation: Spring 2027.
+**Compatibility research and game tools**  
+[Windows patches for Skate 3](https://github.com/TRYINGTHINGSYO/skate3recomp-windows-hardening) · [Experimental Z-A 1.0.0 port](https://github.com/TRYINGTHINGSYO/LZA-Recomp-ZA-1.0.0) · [Smash Ultimate 9.0.2 tools](https://github.com/TRYINGTHINGSYO/Smash-Ultimate-9.0.2-Windows-Tools) · [Minecraft Build Finder](https://github.com/TRYINGTHINGSYO/MINECRAFTTEST)
 
-[All repositories](https://github.com/TRYINGTHINGSYO?tab=repositories)
+## Get involved
+
+For a bug report, include the version, platform and smallest reproducible example. Use synthetic data and omit credentials, private logs and game files. For a design question, start in the project’s Discussions tab where available.
+
+[Browse all public repositories](https://github.com/TRYINGTHINGSYO?tab=repositories)
