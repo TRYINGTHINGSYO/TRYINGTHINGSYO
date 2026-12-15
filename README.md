@@ -2,6 +2,13 @@
 
 I build tools for inspecting software, tracing changes through Git history and testing how applications behave. I also contribute to game recompilation projects, with a focus on Windows compatibility and input handling.
 
+## Upstream contributions shipped in releases
+
+Two of my contributions have been included in official upstream releases:
+
+- **[Kerosene](https://github.com/ACDevkit/Kerosene)** — Implemented No Vehicle Ejection for motorcycle and bicycle riders and passengers. Credited in the [release notes](https://github.com/ACDevkit/Kerosene/releases) for [PR #161](https://github.com/ACDevkit/Kerosene/pull/161).
+- **[Skate 3 Recomp](https://github.com/mchughalex/skate3recomp)** — Co-authored a Windows compatibility fix replacing on-disk executable rewriting with runtime window icons. Shipped in [v2.1.0](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0).
+
 ## Featured projects
 
 ### [ExSoftware](https://github.com/TRYINGTHINGSYO/exsoftware)
@@ -15,7 +22,7 @@ Compare two software versions locally. Follow a change into a nested archive, in
 | Project | My work | Explore |
 | --- | --- | --- |
 | [ViceLink Optimized](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized) | Event-driven UDP, player movement timing and regression labs in a fork of [NextMP/ViceLink](https://git.gtahub.st/NextMP/ViceLink). | [Experimental builds](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized/releases) |
-| [Kerosene Optimized](https://github.com/TRYINGTHINGSYO/Kerosene-Optimized) | Motorcycle and bicycle ejection protection, translations and simulator tests for [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene). | [Upstream PR #161](https://github.com/ACDevkit/Kerosene/pull/161) |
+| [Kerosene Optimized](https://github.com/TRYINGTHINGSYO/Kerosene-Optimized) | Shipped No Vehicle Ejection upstream; also worked on translations and simulator tests for [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene). | [Upstream PR #161](https://github.com/ACDevkit/Kerosene/pull/161) |
 | [Skate 3 Recomp](https://github.com/TRYINGTHINGSYO/skate3recomp) | Helped replace executable rewriting with runtime window icons on Windows. The [upstream project](https://github.com/mchughalex/skate3recomp) shipped the change with co-author credit. | [v2.1.0 notes](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0) |
 | [WWE ’13 Recomp](https://github.com/TRYINGTHINGSYO/wwe13-recomp) | Proposed mouse hover and click support for menus in [PromethenDev’s port](https://github.com/PromethenDev/wwe13-recomp). | [Upstream PR #98](https://github.com/PromethenDev/wwe13-recomp/pull/98) |
 | [Haxy Time Machine AI](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai) | An independent offline Git history explorer with revision-specific citations and optional local Ollama explanations. | [Dashboard transcript](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai/blob/main/docs/dashboard.txt) |
