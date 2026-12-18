@@ -1,5 +1,7 @@
 # TRYINGTHINGSYO
 
+![Profile views](https://komarev.com/ghpvc/?username=TRYINGTHINGSYO&label=Profile+views&color=0969da&style=flat)
+
 I build tools for inspecting software, tracing changes through Git history and testing how applications behave. I also contribute to game recompilation projects, with a focus on Windows compatibility and input handling.
 
 ## Upstream contributions shipped in releases
