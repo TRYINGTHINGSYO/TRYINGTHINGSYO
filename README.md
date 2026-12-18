@@ -41,6 +41,10 @@ Compare two software versions locally. Follow a change into a nested archive, in
 **Compatibility research and game tools**  
 [Windows patches for Skate 3](https://github.com/TRYINGTHINGSYO/skate3recomp-windows-hardening) · [Experimental Z-A 1.0.0 port](https://github.com/TRYINGTHINGSYO/LZA-Recomp-ZA-1.0.0) · [Smash Ultimate 9.0.2 tools](https://github.com/TRYINGTHINGSYO/Smash-Ultimate-9.0.2-Windows-Tools) · [Minecraft Build Finder](https://github.com/TRYINGTHINGSYO/MINECRAFTTEST)
 
+## Sponsor my work
+
+If my projects or contributions have helped you, you can [support my independent open-source development through GitHub Sponsors](https://github.com/sponsors/TRYINGTHINGSYO). Sponsorships are voluntary and help support ongoing development, compatibility improvements, testing, and maintenance.
+
 ## Get involved
 
 For a bug report, include the version, platform and smallest reproducible example. Use synthetic data and omit credentials, private logs and game files. For a design question, start in the project’s Discussions tab where available.
