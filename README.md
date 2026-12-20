@@ -6,8 +6,9 @@ I build tools for inspecting software, tracing changes through Git history and t
 
 ## Upstream contributions shipped in releases
 
-Two of my contributions have been included in official upstream releases:
+Three of my contributions have been included in official upstream releases:
 
+- **[pytest-fixture-classes](https://github.com/zmievsa/pytest-fixture-classes)** — Fixed a packaging regression by migrating the build backend to Hatchling and restoring tests and compatibility files in the source distribution. Merged in [PR #13](https://github.com/zmievsa/pytest-fixture-classes/pull/13) and credited by name in the [2.0.1 release notes](https://github.com/zmievsa/pytest-fixture-classes/releases/tag/2.0.1).
 - **[Kerosene](https://github.com/ACDevkit/Kerosene)** — Implemented No Vehicle Ejection for motorcycle and bicycle riders and passengers. Credited in the [release notes](https://github.com/ACDevkit/Kerosene/releases) for [PR #161](https://github.com/ACDevkit/Kerosene/pull/161).
 - **[Skate 3 Recomp](https://github.com/mchughalex/skate3recomp)** — Co-authored a Windows compatibility fix replacing on-disk executable rewriting with runtime window icons. Shipped in [v2.1.0](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0).
 
