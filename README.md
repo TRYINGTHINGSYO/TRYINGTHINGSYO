@@ -1,55 +1,59 @@
-# TRYINGTHINGSYO
+# Blake Sims
 
-![Profile views](https://komarev.com/ghpvc/?username=TRYINGTHINGSYO&label=Profile+views&color=0969da&style=flat)
+**Senior-year college student · Dean’s List · Independent software developer · Open-source contributor**
 
-I build tools for inspecting software, tracing changes through Git history and testing how applications behave. I also contribute to game recompilation projects, with a focus on Windows compatibility and input handling.
+I build tools that make software easier to understand, test, and maintain. My focus is on reproducible bug reports, regression testing, accessible software, Windows/Linux compatibility, and local-first developer tooling.
 
-## Upstream contributions shipped in releases
+I enjoy working with maintainers, investigating real problems, and turning proposed fixes into changes that can be independently verified.
 
-Three of my contributions have been included in official upstream releases:
+## Contributions shipped upstream
 
-- **[pytest-fixture-classes](https://github.com/zmievsa/pytest-fixture-classes)** — Fixed a packaging regression by migrating the build backend to Hatchling and restoring tests and compatibility files in the source distribution. Merged in [PR #13](https://github.com/zmievsa/pytest-fixture-classes/pull/13) and credited by name in the [2.0.1 release notes](https://github.com/zmievsa/pytest-fixture-classes/releases/tag/2.0.1).
-- **[Kerosene](https://github.com/ACDevkit/Kerosene)** — Implemented No Vehicle Ejection for motorcycle and bicycle riders and passengers. Credited in the [release notes](https://github.com/ACDevkit/Kerosene/releases) for [PR #161](https://github.com/ACDevkit/Kerosene/pull/161).
-- **[Skate 3 Recomp](https://github.com/mchughalex/skate3recomp)** — Co-authored a Windows compatibility fix replacing on-disk executable rewriting with runtime window and taskbar icons. Credited as @TRYINGTHINGSYO in the [v2.1.0 release notes](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0#stability-and-bug-fixes) for [PR #209](https://github.com/mchughalex/skate3recomp/pull/209), with co-author credit in the [upstream commit](https://github.com/mchughalex/skate3recomp/commit/6a0736504463d36c36ad2b468f98cf155b723a24).
+Three contributions to independent open-source projects have been credited in official releases.
 
-## Featured projects
-
-### [ExSoftware](https://github.com/TRYINGTHINGSYO/exsoftware)
-
-Compare two software versions locally. Follow a change into a nested archive, inspect executable imports and trace each finding to its source in the report.
-
-[Windows x64 beta](https://github.com/TRYINGTHINGSYO/exsoftware/releases/tag/v0.6.0) · [Sample comparison](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/examples/WALKTHROUGH.md) · [Security limits](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/docs/SECURITY_LIMITATIONS.md)
-
-[![ExSoftware comparing two versions of the Northstar sample archive](https://raw.githubusercontent.com/TRYINGTHINGSYO/exsoftware/preview/docs/screenshots/comparison.png)](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/docs/WORKSPACE.md)
-
-| Project | My work | Explore |
+| Project | Contribution | Evidence |
 | --- | --- | --- |
-| [ViceLink Optimized](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized) | Event-driven UDP, player movement timing and regression labs in a fork of [NextMP/ViceLink](https://git.gtahub.st/NextMP/ViceLink). | [Experimental builds](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized/releases) |
-| [Kerosene Optimized](https://github.com/TRYINGTHINGSYO/Kerosene-Optimized) | Shipped No Vehicle Ejection upstream; also worked on translations and simulator tests for [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene). | [Upstream PR #161](https://github.com/ACDevkit/Kerosene/pull/161) |
-| [Skate 3 Recomp](https://github.com/TRYINGTHINGSYO/skate3recomp) | Helped replace executable rewriting with runtime window icons on Windows. The [upstream project](https://github.com/mchughalex/skate3recomp) shipped the change with co-author credit. | [v2.1.0 credit](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0#stability-and-bug-fixes) · [Co-authored commit](https://github.com/mchughalex/skate3recomp/commit/6a0736504463d36c36ad2b468f98cf155b723a24) |
-| [WWE ’13 Recomp](https://github.com/TRYINGTHINGSYO/wwe13-recomp) | Proposed mouse hover and click support for menus in [PromethenDev’s port](https://github.com/PromethenDev/wwe13-recomp). | [Upstream PR #98](https://github.com/PromethenDev/wwe13-recomp/pull/98) |
-| [Haxy Time Machine AI](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai) | An independent offline Git history explorer with revision-specific citations and optional local Ollama explanations. | [Dashboard transcript](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai/blob/main/docs/dashboard.txt) |
+| **pytest-fixture-classes** | Reproduced a Python packaging regression, migrated the build backend to Hatchling, restored missing source-distribution files, and added a packaging CI check. | [Merged PR #13](https://github.com/zmievsa/pytest-fixture-classes/pull/13) · [2.0.1 release credit](https://github.com/zmievsa/pytest-fixture-classes/releases/tag/2.0.1) |
+| **Skate 3 Recomp** | Co-authored a Windows compatibility change that removes executable icon rewriting while retaining runtime window and taskbar icons. | [PR #209](https://github.com/mchughalex/skate3recomp/pull/209) · [v2.1.0 release credit](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0#stability-and-bug-fixes) · [Co-authored commit](https://github.com/mchughalex/skate3recomp/commit/6a0736504463d36c36ad2b468f98cf155b723a24) |
+| **Kerosene** | Contributed a No Vehicle Ejection feature for motorcycle and bicycle riders and passengers, with simulator coverage and restoration behavior. | [PR #161](https://github.com/ACDevkit/Kerosene/pull/161) · [Upstream release credit](https://github.com/ACDevkit/Kerosene/releases) |
 
-## More projects by category
+## Current upstream work & QA
 
-**Developer tools**  
-[Egress Lab](https://github.com/TRYINGTHINGSYO/egress-lab) tests keyboard access to cancellation and account deletion. [GithubArchive+](https://github.com/TRYINGTHINGSYO/GithubArchiver) indexes repository metadata from GH Archive and GitHub Search.
+- **[NVIDIA NOCA — issue #86](https://github.com/NVIDIA/NOCA/issues/86):** Investigated and reproduced a Windows/WSL2 deployment failure involving a global service mutex. Published sanitized logs, source-level findings, and proposed QA acceptance criteria. **Open bug report; a fix has not been verified.**
+- **[Sotto — PR #1235](https://github.com/getsotto/sotto/pull/1235):** Proposed a Rust CLI improvement that displays whether a task produces a test summary, with targeted regression tests. **Open PR.**
+- **[AsTeRICS AAC — PR #947](https://github.com/asterics/Asterics-AAC/pull/947):** Independently checked an upstream settings-import fix on desktop and a physical iPhone, including keyboard navigation and persistence. **Independent QA, not the PR author.**
+- **[WWE ’13 Recomp — PR #98](https://github.com/PromethenDev/wwe13-recomp/pull/98):** Proposed opt-in mouse interaction for in-game menus while preserving existing keyboard and controller navigation. **Open PR.**
 
-**Voice and livestreams**  
-[DiscordTalk](https://github.com/TRYINGTHINGSYO/DiscordTalk) runs a configurable voice assistant locally or in Discord. [LiveQueue](https://github.com/TRYINGTHINGSYO/LiveQueue) routes Twitch chat commands to streamer queues.
+## Featured independent projects
 
-**Web and desktop apps**  
-[ClosetMatch](https://github.com/TRYINGTHINGSYO/closetmatch) plans outfits from a personal wardrobe. [Group Theater](https://github.com/TRYINGTHINGSYO/MovieSite) synchronizes watch parties. [Photo Clip](https://github.com/TRYINGTHINGSYO/PhotoClip) sends iPhone photos to the Windows clipboard.
+| Project | What it does |
+| --- | --- |
+| [**Pytest Regression Replay**](https://github.com/TRYINGTHINGSYO/pytest-regression-replay) | Python CLI and GitHub Action that run changed regression tests against the base and head revisions to measure reproducible red-to-green outcomes. Results distinguish proven, unchanged, and inconclusive observations. |
+| [**Egress Lab**](https://github.com/TRYINGTHINGSYO/egress-lab) | Accessibility QA workbench combining keyboard journeys, browser automation, screenshot comparisons, recordings, and graph-based repair planning for account cancellation, deletion, and export. |
+| [**GithubArchive+**](https://github.com/TRYINGTHINGSYO/GithubArchiver) | Metadata-first repository discovery and history explorer built with SvelteKit and SQLite, with GH Archive and GitHub Search ingestion and optional artifact archiving. |
+| [**ExSoftware**](https://github.com/TRYINGTHINGSYO/exsoftware) | Local static-analysis and version-comparison tool for archives and executables, with traceable findings. [Windows beta](https://github.com/TRYINGTHINGSYO/exsoftware/releases/tag/v0.6.0) · [Security and verification limits](https://github.com/TRYINGTHINGSYO/exsoftware/blob/preview/docs/SECURITY_LIMITATIONS.md) |
+| [**Haxy Time Machine AI**](https://github.com/TRYINGTHINGSYO/haxy-time-machine-ai) | Offline-first Git history explorer with revision-specific code citations, deterministic retrieval, and optional local Ollama explanations. |
+| [**DiscordTalk**](https://github.com/TRYINGTHINGSYO/DiscordTalk) | Modular local voice assistant and Discord voice framework with speech recognition, configurable local LLM providers, streaming speech, and opt-in controls. |
 
-**Compatibility research and game tools**  
-[Windows patches for Skate 3](https://github.com/TRYINGTHINGSYO/skate3recomp-windows-hardening) · [Experimental Z-A 1.0.0 port](https://github.com/TRYINGTHINGSYO/LZA-Recomp-ZA-1.0.0) · [Smash Ultimate 9.0.2 tools](https://github.com/TRYINGTHINGSYO/Smash-Ultimate-9.0.2-Windows-Tools) · [Minecraft Build Finder](https://github.com/TRYINGTHINGSYO/MINECRAFTTEST)
+### More experiments and applications
 
-## Sponsor my work
+[PhotoClip](https://github.com/TRYINGTHINGSYO/PhotoClip) — iPhone-to-Windows photo clipboard · [LiveQueue](https://github.com/TRYINGTHINGSYO/LiveQueue) — Twitch queue tooling · [ClosetMatch](https://github.com/TRYINGTHINGSYO/closetmatch) — wardrobe planning · [Group Theater](https://github.com/TRYINGTHINGSYO/MovieSite) — synchronized watch parties · [ViceLink Optimized](https://github.com/TRYINGTHINGSYO/ViceLink-Optimized) — networking and timing experiments
 
-If my projects or contributions have helped you, you can [support my independent open-source development through GitHub Sponsors](https://github.com/sponsors/TRYINGTHINGSYO). Sponsorships are voluntary and help support ongoing development, compatibility improvements, testing, and maintenance.
+## How I work
 
-## Get involved
+| Area | Tools & practices |
+| --- | --- |
+| Software testing | pytest, Playwright, regression reproduction, test matrices, packaging validation, CI |
+| Development | Python, TypeScript, JavaScript, Rust and C++ contributions, SQLite, SvelteKit |
+| Platforms | Windows, Linux, WSL2, PowerShell, Docker |
+| Local AI | OpenAI-compatible endpoints, Ollama, NVIDIA developer tools, bounded and privacy-aware workflows |
+| Collaboration | GitHub issues, pull requests, maintainer feedback, reproducible steps, and transparent verification limits |
 
-For a bug report, include the version, platform and smallest reproducible example. Use synthetic data and omit credentials, private logs and game files. For a design question, start in the project’s Discussions tab where available.
+I use AI-assisted development alongside hands-on testing, source review, and maintainer feedback. I aim to distinguish measured results from hypotheses and to credit upstream authors and collaborators.
 
-[Browse all public repositories](https://github.com/TRYINGTHINGSYO?tab=repositories)
+## Let’s collaborate
+
+I'm interested in scoped software QA, bug reproduction, regression tests, compatibility improvements, and practical open-source development opportunities, including paid tasks and volunteer contributions.
+
+Have a bug that is difficult to reproduce or a small project that needs an extra set of eyes? Start an issue or discussion in the relevant repository.
+
+[Browse my public repositories](https://github.com/TRYINGTHINGSYO?tab=repositories) · [GitHub Sponsors](https://github.com/sponsors/TRYINGTHINGSYO)
