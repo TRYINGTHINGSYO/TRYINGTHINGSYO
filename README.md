@@ -6,6 +6,15 @@ I build tools that make software easier to understand, test, and maintain. My fo
 
 I enjoy working with maintainers, investigating real problems, and turning proposed fixes into changes that can be independently verified.
 
+## External pull request activity
+
+[![External PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO&label=External%20PRs&color=0969da&style=flat-square&logo=github)](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO&type=pullrequests)
+[![Merged](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO%20is%3Amerged&label=Merged&color=8250df&style=flat-square&logo=github)](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO%20is%3Amerged&type=pullrequests)
+[![Closed without merge](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO%20is%3Aclosed%20is%3Aunmerged&label=Closed%20without%20merge&color=cf222e&style=flat-square&logo=github)](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO%20is%3Aclosed%20is%3Aunmerged&type=pullrequests)
+[![Open](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO%20is%3Aopen&label=Open&color=1a7f37&style=flat-square&logo=github)](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ATRYINGTHINGSYO%20-user%3ATRYINGTHINGSYO%20is%3Aopen&type=pullrequests)
+
+*Live counts of public pull requests I authored against other owners’ repositories, excluding my own projects. Closed without merge is separate from merged; separately integrated or credited contributions are documented below.*
+
 ## Contributions shipped upstream
 
 Three contributions to independent open-source projects have been credited in official releases.
