@@ -25,8 +25,11 @@ Three contributions to independent open-source projects have been credited in of
 | **Skate 3 Recomp** | Co-authored a Windows compatibility change that removes executable icon rewriting while retaining runtime window and taskbar icons. | [PR #209](https://github.com/mchughalex/skate3recomp/pull/209) · [v2.1.0 release credit](https://github.com/mchughalex/skate3recomp/releases/tag/v2.1.0#stability-and-bug-fixes) · [Co-authored commit](https://github.com/mchughalex/skate3recomp/commit/6a0736504463d36c36ad2b468f98cf155b723a24) |
 | **Kerosene** | Contributed a No Vehicle Ejection feature for motorcycle and bicycle riders and passengers, with simulator coverage and restoration behavior. | [PR #161](https://github.com/ACDevkit/Kerosene/pull/161) · [Upstream release credit](https://github.com/ACDevkit/Kerosene/releases) |
 
+**Downstream adoption:** pytest-fixture-classes 2.0.1, which includes my upstream packaging fix, was adopted as a test dependency by two SAP open-source repositories: [flake8-tergeo #602](https://github.com/SAP/flake8-tergeo/pull/602) and [pylint-per-file-ignores #390](https://github.com/SAP/pylint-per-file-ignores/pull/390). Both merged automated dependency updates credit my upstream contribution.
+
 ## Current upstream work & QA
 
+- **[SightPress — issue #57](https://github.com/sightpress/skeleton/issues/57):** Manually reproduced a Windows Docker installation failure, documented the line-ending workaround, and completed keyboard-only sign-in, publication and upload checks. **Open bug report; independent QA.**
 - **[NVIDIA NOCA — issue #86](https://github.com/NVIDIA/NOCA/issues/86):** Investigated and reproduced a Windows/WSL2 deployment failure involving a global service mutex. Published sanitized logs, source-level findings, and proposed QA acceptance criteria. **Open bug report; a fix has not been verified.**
 - **[Sotto — PR #1235](https://github.com/getsotto/sotto/pull/1235):** Proposed a Rust CLI improvement that displays whether a task produces a test summary, with targeted regression tests. **Open PR.**
 - **[AsTeRICS AAC — PR #947](https://github.com/asterics/Asterics-AAC/pull/947):** Independently checked an upstream settings-import fix on desktop and a physical iPhone, including keyboard navigation and persistence. **Independent QA, not the PR author.**
